@@ -1,0 +1,51 @@
+{
+  "entities": {
+    "store_data": {
+      "title": "Emas Kafa Store Data",
+      "description": "Contains live gold prices, store configurations, weight tiers, and FAQs",
+      "type": "document",
+      "path": "store_data/current",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "lastUpdated": { "type": "string" },
+          "baseSellingPriceAntam": { "type": "number" },
+          "baseSellingPriceUbs": { "type": "number" },
+          "baseBuybackPrice": { "type": "number" },
+          "previousBaseSellingPriceAntam": { "type": "number" },
+          "previousBaseSellingPriceUbs": { "type": "number" },
+          "config": {
+            "type": "object",
+            "properties": {
+              "storeName": { "type": "string" },
+              "tagline": { "type": "string" },
+              "whatsappNumber": { "type": "string" },
+              "whatsappName": { "type": "string" },
+              "websiteUrl": { "type": "string" },
+              "storeAddress": { "type": "string" },
+              "operatingHours": { "type": "string" },
+              "announcement": { "type": "string" },
+              "adminPin": { "type": "string" },
+              "hideOutOfStock": { "type": "boolean" },
+              "themeColor": { "type": "string" },
+              "dashboardTitle": { "type": "string" },
+              "orderButtonText": { "type": "string" },
+              "buybackButtonText": { "type": "string" },
+              "tabAntamLabel": { "type": "string" },
+              "tabUbsLabel": { "type": "string" }
+            }
+          },
+          "weightTiers": { "type": "array" },
+          "faqs": { "type": "array" }
+        }
+      }
+    }
+  },
+  "securityRules": [
+    {
+      "collection": "store_data",
+      "read": "true",
+      "write": "true"
+    }
+  ]
+}

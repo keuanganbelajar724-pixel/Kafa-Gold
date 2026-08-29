@@ -1,0 +1,6 @@
+{
+  "name": "Emas Kafa",
+  "description": "Dashboard Harga Emas Hari Ini, Simulasi Investasi, dan Platform Admin Update Harga Emas Kafa Enterprise",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
